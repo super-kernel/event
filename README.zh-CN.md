@@ -67,8 +67,7 @@ final readonly class NameTheApplication implements ListenerInterface
 构建项目，然后查询应用的名称：
 
 ```bash
-skernel build
-php bin/bootstrap.php --version
+skernel run -- --version
 ```
 
 输出以 `Billing` 开头。

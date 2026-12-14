@@ -67,8 +67,7 @@ final readonly class NameTheApplication implements ListenerInterface
 Build the project and ask the application for its name:
 
 ```bash
-skernel build
-php bin/bootstrap.php --version
+skernel run -- --version
 ```
 
 The output starts with `Billing`.
