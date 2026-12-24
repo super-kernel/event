@@ -88,7 +88,7 @@ The output starts with `Billing`.
 
 ## Documentation
 
-The developer documentation describes both events, more listener examples, and how the packages that publish them work together: [SuperKernel Event](https://github.com/super-kernel/.github/blob/main/docs/components/event.md).
+The developer documentation describes both events, more listener examples, and how the packages that publish them work together: [SuperKernel Event](https://github.com/super-kernel/.github/blob/main/docs/en/components/event.md).
 
 ## License
 
