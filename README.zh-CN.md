@@ -88,7 +88,7 @@ skernel run -- --version
 
 ## 文档
 
-开发者文档介绍了这两个事件、更多监听器示例，以及发布它们的各个包如何协同工作：[SuperKernel Event](https://github.com/super-kernel/.github/blob/main/docs/components/event.zh-CN.md)。
+开发者文档介绍了这两个事件、更多监听器示例，以及发布它们的各个包如何协同工作：[SuperKernel Event](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/event.md)。
 
 ## 许可证
 
